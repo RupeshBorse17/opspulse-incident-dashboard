@@ -1,4 +1,5 @@
-https://github.com/RupeshBorse17/opspulse-incident-dashboard
+![Uploading Screenshot (1259).png…]()
+
 # OpsPulse — Incident Management Dashboard
 
 ## 1. Project Name and Description
