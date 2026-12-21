@@ -1,4 +1,5 @@
-![Uploading Screenshot (1259).png…]()
+
+<img width="1920" height="1080" alt="Screenshot (1259)" src="https://github.com/user-attachments/assets/d8886163-ace5-43ed-bee6-a7ac967fe91e" />
 
 # OpsPulse — Incident Management Dashboard
 
