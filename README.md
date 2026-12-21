@@ -47,7 +47,4 @@ OpsPulse follows a decoupled client-server architecture:
 - npm (v9 or higher)
 - MongoDB (Local instance or MongoDB Atlas connection URI)
 
-### Clone the Repository
-```bash
-git clone [https://github.com/RupeshBorse17/opspulse-incident-dashboard.git](https://github.com/RupeshBorse17/opspulse-incident-dashboard.git)
 
