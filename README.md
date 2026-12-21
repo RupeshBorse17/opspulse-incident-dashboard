@@ -1,6 +1,16 @@
+
+
+
+
+##  Screenshots
+
+### Dashboard View
+<img width="1920" height="1080" alt="Screenshot (1259)" src="https://github.com/user-attachments/assets/d8886163-ace5-43ed-bee6-a7ac967fe91e" />
+
+### Code0 / CodeZero Review Session
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7cdf2e32-de77-4deb-a0f6-28a9909d6a5b" />
 
-<img width="1920" height="1080" alt="Screenshot (1259)" src="https://github.com/user-attachments/assets/d8886163-ace5-43ed-bee6-a7ac967fe91e" />
+
 OpsPulse — Incident Management Dashboard
 # OpsPulse — Incident Management Dashboard
 
@@ -121,23 +131,17 @@ Open **`http://localhost:5173`** in your browser to access the OpsPulse Dashboar
 
 ---
 
-## 7. Screenshots
 
-### Dashboard View
-![OpsPulse Dashboard](./screenshots/dashboard.png)
-
-### Code0 / CodeZero Review Session
-![Code0 Review Session](./screenshots/code0-review.png)
 
 ---
 
-## 8. AI Development Experience (Code0)
+## 7. AI Development Experience (Code0)
 
 During this assessment, I installed and authenticated the **Code0 / CodeZero VS Code Extension (`frigga.code0`)** using the GitHub Copilot CLI (`copilot login`). I used CodeZero directly inside the repository to trace form validation and filtering logic end to end across both frontend and backend files, uncover subtle edge cases, and confirm schema-to-UI consistency. Every finding returned by CodeZero was cross-checked manually against the source files and tested in the browser UI.
 
 ---
 
-## 9. Specific Tasks Where Code0 Was Used
+## 8. Specific Tasks Where Code0 Was Used
 
 ### Task 1: Form Validation & Backend Schema Audit (`IncidentForm.jsx` & `Incident.model.js`)
 - **How Code0 helped:** Traced `handleSubmit` validation rules (`trim()`, empty-field rejection, submit button locking) alongside `backend/models/Incident.model.js` required fields and severity/status enums. It surfaced gaps such as missing length limits, missing HTML `required` attributes, lack of backend trimming on `description` and `serviceName`, and generic error messaging.
